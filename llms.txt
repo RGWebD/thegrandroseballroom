@@ -1,0 +1,25 @@
+# The Grand Rose Ballroom
+
+> Luxury wedding and event venue in Jacksonville, Florida (Regency Court), offering the Rose & Lilly Suites, custom all-inclusive event design by Event Master Stylist Pam Polite, Venue-Only Rental starting at $5,000, and nationwide off-site event styling.
+
+## Key Facts
+- Address: 9222 Arlington Expy, Jacksonville, FL 32225 (Regency Court)
+- Phone: (904) 382-7927
+- Email: thegrandroseballroom7@gmail.com
+- Google Rating: 4.9 out of 5 (118 reviews)
+- Capacity: 200 seated / 300 unseated reception
+- Pricing: Venue-Only Rental starting at $5,000; custom all-inclusive design packages available
+- Hours: Mon-Fri 9:00 AM - 5:00 PM, Sat 8:00 AM - 5:00 PM, Sun Closed (VIP Tours by appointment)
+- Accessibility: Wheelchair-accessible entrance, parking lot, and restroom
+- Social: https://www.facebook.com/thegrandroseballroomjax | https://www.instagram.com/thegrandroseballroomjax
+
+## Pages
+- Home: https://rgwebd.github.io/thegrandroseballroom/
+- The Venue & Suites: https://rgwebd.github.io/thegrandroseballroom/venue.html
+- Weddings & Receptions: https://rgwebd.github.io/thegrandroseballroom/weddings.html
+- Private & Corporate Events: https://rgwebd.github.io/thegrandroseballroom/events.html
+- Off-Site Styling: https://rgwebd.github.io/thegrandroseballroom/offsite.html
+- Photo Gallery & Lookbook: https://rgwebd.github.io/thegrandroseballroom/gallery.html
+- Reviews & Guest Book: https://rgwebd.github.io/thegrandroseballroom/reviews.html
+- FAQ: https://rgwebd.github.io/thegrandroseballroom/faq.html
+- Contact & VIP Tour: https://rgwebd.github.io/thegrandroseballroom/contact.html
